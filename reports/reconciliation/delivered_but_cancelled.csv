@@ -1,0 +1,5 @@
+issue_type,severity,order_id,reference,order_amount,paid_amount,difference,detail
+DELIVERED_BUT_CANCELLED,CRITICAL,APP:MOB5146,MOB5146,1099.00,,,Courier reports delivered for a cancelled order
+DELIVERED_BUT_CANCELLED,CRITICAL,APP:MOB5240,MOB5240,2999.00,,,Courier reports delivered for a cancelled order
+DELIVERED_BUT_CANCELLED,CRITICAL,WEB:WEB1149,WEB1149,1799.00,,,Courier reports delivered for a cancelled order
+DELIVERED_BUT_CANCELLED,CRITICAL,WEB:WEB1247,WEB1247,798.00,,,Courier reports delivered for a cancelled order

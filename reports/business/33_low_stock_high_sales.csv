@@ -1,0 +1,5 @@
+product_id,product_name,stock_quantity,units_sold
+PROD107,Running Shoes,11,87
+PROD101,Wireless Earbuds,12,66
+PROD102,Smart Watch,3,59
+PROD115,LED Desk Lamp,6,54

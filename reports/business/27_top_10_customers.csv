@@ -1,0 +1,11 @@
+customer_id,customer_name,city,orders,purchase_value
+CUST0049,Priya Singh,Delhi,17,54246.00
+CUST0058,Sai Das,Hyderabad,7,33785.00
+CUST0055,Vivaan Das,Mumbai,9,27635.00
+CUST0007,Sai Rao,Ahmedabad,10,26983.00
+CUST0005,Rohan Joshi,Hyderabad,9,25437.00
+CUST0017,Pooja Rao,Kolkata,2,24391.00
+CUST0040,Nikhil Patel,Ahmedabad,7,20952.00
+CUST0057,Neha Reddy,Delhi,8,20637.00
+CUST0034,Diya Rao,Pune,7,19937.00
+CUST0052,Priya Joshi,Ahmedabad,11,19758.00

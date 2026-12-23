@@ -1,0 +1,2 @@
+issue_type,severity,order_id,reference,order_amount,paid_amount,difference,detail
+DELIVERY_WITHOUT_ORDER,MEDIUM,,WEB9996,,,,DEL90001 DELIVERED

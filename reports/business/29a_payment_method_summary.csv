@@ -1,0 +1,6 @@
+payment_method,attempts,successful,failed,collected
+UPI,184,155,23,393458.00
+Debit Card,95,78,14,187988.00
+Credit Card,82,71,8,181266.00
+COD,89,69,18,162663.00
+Net Banking,84,67,14,162371.00
