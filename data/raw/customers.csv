@@ -1,0 +1,131 @@
+customer_id,customer_name,email,mobile_number,city,registration_date
+CUST0001,Sai Reddy,sai.reddy1@example.com,+91 94079 43839,Bengaluru,03/07/2025
+CUST0002,Aadhya Das,aadhya.das2@example.com,+91 92840 27113,Hyderabad,09 Jan 2026
+CUST0003,Sneha Verma,sneha.verma3@example.com,9134031070,Kolkata,2025-02-10
+CUST0004,Nikhil Nair,nikhil.nair4@example.com,9890566476,Pune,2025-10-23
+CUST0005,Rohan Joshi,rohan.joshi5@example.com,919074684276,Hyderabad,2025-12-05
+CUST0006,Karthik Nair,karthik.nair6@example.com,908-567-5980,Delhi,2026-03-20
+CUST0007,Sai Rao,sai.rao7@example.com,9298471886,Ahmedabad,22-11-2025
+CUST0008,Aadhya Patel,aadhya.patel8@example.com,919397478786,Pune,18/04/2025
+CUST0009,Ananya Joshi,ananya.joshi9@example.com,09733953718,Bengaluru,08-11-2025
+CUST0010,Ishaan Verma,ishaan.verma10@example.com,919782893941,Delhi,2025-03-25
+CUST0011,Sneha Rao,sneha.rao11@example.com,9289854268,Delhi,17-12-2025
+CUST0012,Saanvi Sharma,saanvi.sharma12@example.com,919245938494,Hyderabad,17 Feb 2026
+CUST0013,Saanvi Rao,saanvi.rao13@example.com,928-748-4583,Bengaluru,2025-04-19
+CUST0014,Pooja Joshi,pooja.joshi14@example.com,09337882805,Delhi,02-12-2025
+CUST0015,Kavya Rao,kavya.rao15@example.com,919949921299,Ahmedabad,2025-03-15
+CUST0016,Ananya Patel,ananya.patel16@example.com,+91 92648 14270,Chennai,18/01/2026
+CUST0017,Pooja Rao,pooja.rao17@example.com,919964029981,Kolkata,05-07-2025
+CUST0018,Karthik Patel,karthik.patel18@example.com,09547099690,Ahmedabad,16 Feb 2025
+CUST0019,Vivaan Reddy,vivaan.reddy19@example.com,09164112119,Mumbai,2026-02-10
+CUST0020,Priya Das,priya.das20@example.com,919068212356,Kolkata,2025-07-15
+CUST0021,Neha Singh,neha.singh21@example.com,+91 95681 32202,Chennai,13-05-2026
+CUST0022,Nikhil Sharma,nikhil.sharma22@example.com,919730448745,Bengaluru,2025-12-16
+CUST0023,Nikhil Nair,nikhil.nair23@example.com,919825276600,Pune,27/02/2025
+CUST0024,Diya Rao,diya.rao24@example.com,916-982-0594,Ahmedabad,02-01-2025
+CUST0025,Ananya Verma,ananya.verma25@example.com,981-815-0683,Mumbai,2025-09-17
+CUST0026,Sai Menon,sai.menon26@example.com,919320452650,Delhi,2025-03-20
+CUST0027,Aadhya Patel,aadhya.patel27@example.com,09579153816,Hyderabad,03 Nov 2025
+CUST0028,Saanvi Singh,saanvi.singh28@example.com,9020912992,Bengaluru,21-04-2026
+CUST0029,Aadhya Nair,aadhya.nair29@example.com,09257109965,Hyderabad,04 May 2025
+CUST0030,Pooja Reddy,pooja.reddy30@example.com,909-196-9690,Ahmedabad,2026-02-22
+CUST0031,Aditya Verma,aditya.verma31@example.com,9822308461,Mumbai,07-03-2025
+CUST0032,Kavya Verma,kavya.verma32@example.com,9177303722,Chennai,28-09-2025
+CUST0033,Neha Rao,neha.rao33@example.com,9227416584,Delhi,2026-01-01
+CUST0034,Diya Rao,diya.rao34@example.com,+91 97212 18382,Pune,13-08-2025
+CUST0035,Rahul Singh,rahul.singh35@example.com,+91 91299 27269,Delhi,2025-04-26
+CUST0036,Aditya Gupta,aditya.gupta36@example.com,919022585366,Delhi,29/10/2025
+CUST0037,Karthik Sharma,karthik.sharma37@example.com,+91 90762 28245,Hyderabad,28-04-2025
+CUST0038,Aditya Sharma,aditya.sharma38@example.com,+91 99230 26480,Pune,06-02-2025
+CUST0039,Rahul Iyer,rahul.iyer39@example.com,+91 92990 12686,Ahmedabad,2025-04-20
+CUST0040,Nikhil Patel,nikhil.patel40@example.com,919776693898,Ahmedabad,2025-05-05
+CUST0041,Kavya Rao,kavya.rao41@example.com,920-445-1095,Bengaluru,19 Feb 2025
+CUST0042,Priya Gupta,priya.gupta42@example.com,9454814084,Kolkata,28/08/2025
+CUST0043,Vivaan Menon,vivaan.menon43@example.com,9701642483,Bengaluru,2025-02-01
+CUST0044,Meera Joshi,meera.joshi44@example.com,936-432-3393,Bengaluru,2025-05-08
+CUST0045,Rohan Iyer,rohan.iyer45@example.com,9575832441,Ahmedabad,2025-03-13
+CUST0046,Priya Patel,priya.patel46@example.com,9299085574,Ahmedabad,2025-05-08
+CUST0047,Aditya Singh,aditya.singh47@example.com,09867607278,Bengaluru,2025-01-26
+CUST0048,Nikhil Sharma,nikhil.sharma48@example.com,9100140141,Delhi,2025-03-27
+CUST0049,Priya Singh,priya.singh49@example.com,919516854671,Delhi,2026-03-19
+CUST0050,Meera Sharma,meera.sharma50@example.com,09176777762,Kolkata,2025-01-02
+CUST0051,Meera Nair,meera.nair51@example.com,919994841203,Ahmedabad,27/05/2025
+CUST0052,Priya Joshi,priya.joshi52@example.com,+91 97843 74109,Ahmedabad,2025-03-21
+CUST0053,Rohan Nair,rohan.nair53@example.com,09233754555,Hyderabad,24 Oct 2025
+CUST0054,Nikhil Sharma,nikhil.sharma54@example.com,980-313-2646,Pune,2025-01-30
+CUST0055,Vivaan Das,vivaan.das55@example.com,9511947770,Mumbai,30/01/2025
+CUST0056,Rahul Reddy,rahul.reddy56@example.com,9914122100,Mumbai,05 Feb 2025
+CUST0057,Neha Reddy,neha.reddy57@example.com,9725003955,Delhi,26/07/2025
+CUST0058,Sai Das,sai.das58@example.com,09264371717,Hyderabad,14-11-2025
+CUST0059,Aditya Rao,aditya.rao59@example.com,919705849060,Pune,2026-04-24
+CUST0060,Ananya Iyer,ananya.iyer60@example.com,9719112790,Pune,03 May 2025
+CUST0061,Ananya Rao,ananya.rao61@example.com,914-052-9481,Chennai,2025-08-23
+CUST0062,Saanvi Reddy,saanvi.reddy62@example.com,9010002396,Ahmedabad,15/11/2025
+CUST0063,Pooja Reddy,pooja.reddy63@example.com,907-866-3096,Delhi,17 Sep 2025
+CUST0064,Ananya Patel,ananya.patel64@example.com,9374745382,Bengaluru,27 Mar 2026
+CUST0065,Karthik Gupta,karthik.gupta65@example.com,9306002884,Mumbai,13/08/2025
+CUST0066,Nikhil Joshi,nikhil.joshi66@example.com,09324825305,Hyderabad,08-12-2025
+CUST0067,Nikhil Nair,nikhil.nair67@example.com,971-230-8209,Bengaluru,26/04/2026
+CUST0068,Arjun Nair,arjun.nair68@example.com,9123940587,Bengaluru,16 Jan 2026
+CUST0069,Nikhil Patel,nikhil.patel69@example.com,929-243-1670,Chennai,06/11/2025
+CUST0070,Rohan Joshi,rohan.joshi70@example.com,9368164906,Delhi,18-12-2025
+CUST0071,Ananya Verma,ananya.verma71@example.com,919524557080,Chennai,2026-04-09
+CUST0072,Vivaan Reddy,vivaan.reddy72@example.com,919681057736,Kolkata,01/03/2026
+CUST0073,Ananya Sharma,ananya.sharma73@example.com,900-380-7155,Pune,30-01-2026
+CUST0074,Arjun Menon,arjun.menon74@example.com,928-127-2327,Mumbai,2026-01-15
+CUST0075,Sneha Verma,sneha.verma75@example.com,919757704655,Kolkata,2025-10-15
+CUST0076,Aarav Reddy,aarav.reddy76@example.com,908-079-2472,Mumbai,07 Oct 2025
+CUST0077,Vivaan Gupta,vivaan.gupta77@example.com,962-546-4884,Mumbai,09/08/2025
+CUST0078,Arjun Sharma,arjun.sharma78@example.com,09330989881,Pune,06 Apr 2026
+CUST0079,Vivaan Gupta,vivaan.gupta79@example.com,919225567963,Delhi,08-12-2025
+CUST0080,Sai Gupta,sai.gupta80@example.com,919837643439,Kolkata,14 May 2026
+CUST0081,Neha Joshi,neha.joshi81@example.com,+91 91659 50383,Delhi,19/03/2026
+CUST0082,Ishaan Patel,ishaan.patel82@example.com,9946413444,Kolkata,2025-01-13
+CUST0083,Ishaan Joshi,ishaan.joshi83@example.com,+91 99926 60672,Pune,05-02-2026
+CUST0084,Priya Menon,priya.menon84@example.com,9927781681,Delhi,17-05-2025
+CUST0085,Ishaan Joshi,ishaan.joshi85@example.com,09116066793,Kolkata,23 Mar 2026
+CUST0086,Vivaan Singh,vivaan.singh86@example.com,923-883-6384,Delhi,23-02-2026
+CUST0087,Sneha Gupta,sneha.gupta87@example.com,+91 93276 96198,Delhi,2025-04-25
+CUST0088,Aarav Menon,aarav.menon88@example.com,919207371533,Kolkata,18/06/2025
+CUST0089,Ananya Reddy,ananya.reddy89@example.com,9830353157,Chennai,29-06-2025
+CUST0090,Rahul Rao,rahul.rao90@example.com,9729627019,Pune,26/04/2026
+CUST0091,Aarav Reddy,aarav.reddy91@example.com,+91 99417 12822,Chennai,02/04/2025
+CUST0092,Pooja Nair,pooja.nair92@example.com,+91 90410 78352,Bengaluru,02 Nov 2025
+CUST0093,Priya Gupta,priya.gupta93@example.com,978-226-9302,Pune,12/08/2025
+CUST0094,Neha Verma,neha.verma94@example.com,09124173718,Kolkata,2026-04-06
+CUST0095,Pooja Iyer,pooja.iyer95@example.com,09273506211,Hyderabad,2025-12-29
+CUST0096,Priya Sharma,priya.sharma96@example.com,9558260221,Delhi,2025-07-06
+CUST0097,Priya Reddy,priya.reddy97@example.com,971-321-9781,Pune,16-11-2025
+CUST0098,Saanvi Menon,saanvi.menon98@example.com,919910549476,Bengaluru,04 Jan 2026
+CUST0099,Diya Verma,diya.verma99@example.com,9332091877,Kolkata,17-06-2025
+CUST0100,Meera Joshi,meera.joshi100@example.com,931-745-7352,Mumbai,09-04-2025
+CUST0101,Priya Menon,priya.menon101@example.com,919407104143,Mumbai,2025-11-12
+CUST0102,Pooja Nair,pooja.nair102@example.com,9436019893,Hyderabad,05/06/2025
+CUST0103,Diya Iyer,diya.iyer103@example.com,9461588882,Pune,27-08-2025
+CUST0104,Sneha Singh,sneha.singh104@example.com,972-544-9223,Delhi,2025-09-19
+CUST0105,Kavya Joshi,kavya.joshi105@example.com,+91 91822 04745,Bengaluru,26 May 2025
+CUST0106,Rahul Menon,rahul.menon106@example.com,+91 96796 15069,Pune,17-02-2025
+CUST0107,Karthik Menon,karthik.menon107@example.com,09333310361,Delhi,17 Feb 2026
+CUST0108,Rohan Patel,rohan.patel108@example.com,+91 90262 26563,Hyderabad,06-05-2025
+CUST0109,Kavya Das,kavya.das109@example.com,991-239-8903,Bengaluru,22 Aug 2025
+CUST0110,Priya Menon,priya.menon110@example.com,+91 96181 21922,Delhi,03/01/2026
+CUST0111,Meera Singh,meera.singh111@example.com,942-912-3992,Delhi,17-03-2025
+CUST0112,Aarav Reddy,aarav.reddy112@example.com,+91 98358 22550,Kolkata,23/04/2025
+CUST0113,Ishaan Joshi,ishaan.joshi113@example.com,+91 95561 52900,Ahmedabad,2025-01-26
+CUST0114,Nikhil Iyer,nikhil.iyer114@example.com,9985125921,Bengaluru,2025-08-22
+CUST0115,Arjun Singh,arjun.singh115@example.com,+91 97168 06128,Pune,2026-05-02
+CUST0116,Sneha Das,sneha.das116@example.com,987-510-6572,Kolkata,02 Mar 2026
+CUST0117,Nikhil Singh,nikhil.singh117@example.com,996-336-9870,Mumbai,2026-01-16
+CUST0118,Kavya Singh,kavya.singh118@example.com,9278304807,Delhi,2026-03-07
+CUST0119,Ananya Verma,ananya.verma119@example.com,952-033-2086,Delhi,21-05-2025
+CUST0120,Sneha Reddy,sneha.reddy120@example.com,+91 97661 62966,Chennai,01 May 2025
+CUST9001,SAANVI MENON,SAANVI.MENON98@EXAMPLE.COM,+919910549476,Bengaluru,04/01/2026
+CUST9002,ARJUN NAIR,ARJUN.NAIR68@EXAMPLE.COM,+919123940587,Bengaluru,2026-01-16
+CUST9003,VIVAAN GUPTA,VIVAAN.GUPTA77@EXAMPLE.COM,+919625464884,Mumbai,09/08/2025
+CUST9004,KARTHIK SHARMA,KARTHIK.SHARMA37@EXAMPLE.COM,+919076228245,Hyderabad,2025-04-28
+CUST9005,SAANVI RAO,SAANVI.RAO13@EXAMPLE.COM,+919287484583,Bengaluru,19/04/2025
+CUST9006,ANANYA VERMA,ANANYA.VERMA25@EXAMPLE.COM,+919818150683,Mumbai,2025-09-17
+CUST8001,Sai Reddy,another.person@example.com,9000000001,Bengaluru,03/07/2025
+CUST8002,Lakshmi Pillai,lakshmi.pillai@example.com,+91 92840 27113,Hyderabad,09 Jan 2026
+CUST0006,Karthik Nair,karthik.nair6@example.com,908-567-5980,Delhi,2026-03-20
+CUST0010,Ishaan Verma,ishaan.verma10@example.com,919782893941,Delhi,2025-03-25

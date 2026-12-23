@@ -1,0 +1,23 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD101,Wireless Earbuds,Electronics,boAt,1499,12
+PROD102,Smart Watch,Electronics,Noise,2999,3
+PROD103,Bluetooth Speaker,Electronics,JBL,3499,36
+PROD104,Power Bank,Electronics,Mi,1299,219
+PROD105,USB-C Charger,Electronics,Anker,999,100
+PROD106,Gaming Mouse,Electronics,Logitech,1799,92
+PROD107,Running Shoes,Fashion,Puma,2799,11
+PROD108,Denim Jacket,Fashion,Levis,2499,65
+PROD109,Cotton Kurta,Fashion,Biba,1199,218
+PROD110,Sports T-Shirt,Fashion,Nike,899,56
+PROD111,Leather Wallet,Fashion,Woodland,799,203
+PROD112,Mixer Grinder,Home & Kitchen,Prestige,3299,219
+PROD113,Electric Kettle,Home & Kitchen,Pigeon,749,169
+PROD114,Non-stick Cookware Set,Home & Kitchen,Hawkins,2199,52
+PROD115,LED Desk Lamp,Home & Kitchen,Philips,1099,6
+PROD116,Water Bottle,Home & Kitchen,Milton,399,138
+PROD117,Python Programming,Books,O'Reilly,850,38
+PROD118,SQL Fundamentals,Books,Pearson,620,37
+PROD119,Data Engineering Basics,Books,Packt,990,53
+PROD120,Face Wash,Beauty,Himalaya,199,85
+PROD121,Sunscreen SPF50,Beauty,Lakme,449,89
+PROD122,Hair Dryer,Beauty,Syska,1149,159

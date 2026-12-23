@@ -1,0 +1,4 @@
+website_order_id,customer_id,product_id,order_date,quantity,unit_price,order_status
+WEB1034,CUST0041,PROD107,31/10/2026,1,2799,returned
+WEB1035,CUST0120,PROD104,28-09-2026,1,1299,Shipped
+WEB2001,CUST0004,PROD101,2026-12-16,1,1499,Pending
