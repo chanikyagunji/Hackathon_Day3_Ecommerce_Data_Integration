@@ -1,13 +1,13 @@
 """Shared paths, database connection and value-standardisation helpers."""
 import hashlib
-import os
 import re
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 import pandas as pd
-import pymysql
+
+from config.db_config import DB_NAME, connect  # noqa: F401  (re-exported)
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
@@ -16,7 +16,6 @@ INCREMENTAL = ROOT / "data" / "incremental"
 PROCESSED = ROOT / "data" / "processed"
 REPORTS = ROOT / "reports"
 SQL = ROOT / "sql"
-DB_NAME = os.getenv("DB_NAME", "ShopSphere_Ecommerce_DB")
 
 SOURCES = {
     "website_orders": "website_orders.csv",
@@ -33,18 +32,6 @@ KEYS = {"website_orders": ["website_order_id", "product_id"], "mobile_orders": [
 
 # Slash and dash dates are read day-first (Indian convention).
 DATE_FORMATS = ("%Y-%m-%d", "%Y-%m-%d %H:%M:%S", "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y", "%Y/%m/%d")
-
-
-def connect(database=DB_NAME):
-    return pymysql.connect(
-        host=os.getenv("DB_HOST", "127.0.0.1"),
-        port=int(os.getenv("DB_PORT", "3306")),
-        user=os.getenv("DB_USER", "shopsphere"),
-        password=os.getenv("DB_PASSWORD", "shopsphere"),
-        database=database,
-        charset="utf8mb4",
-        autocommit=False,
-    )
 
 
 def query(conn, sql, params=None):

@@ -8,7 +8,8 @@ import subprocess
 import openpyxl
 import pytest
 
-from src import dashboard, etl
+import m3_load_mysql as etl
+from src import dashboard
 from src.common import (DB_NAME, INCREMENTAL, RAW, clean_amount, clean_date, clean_mobile, connect, query)
 
 if "test" not in DB_NAME.lower():

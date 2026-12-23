@@ -2,7 +2,7 @@
 
 | Member | Role | Task assigned | Work completed | Python / SQL implementation | Problems and fixes | Commit ids |
 |---|---|---|---|---|---|---|
-| | Data Integration Engineer | | | `src/etl.py`, `docs/data_mapping.md` | | |
+| | Data Integration Engineer | | | `docs/data_mapping.md`, matching rules | | |
 | | Python Developer | | | `src/profile_data.py`, cleaning helpers in `src/common.py` | | |
-| | Database Engineer | | | `sql/01_schema.sql`, `sql/02_views.sql` | | |
+| Chanu (Member 3) | Database Engineer | MySQL database and backend API (Stage 04): schema, data loading, incremental loading, API | | `m3_load_mysql.py`, `web/app.py`, `config/db_config.py`, `sql/` | | |
 | | Data Analyst | | | `sql/03_business_queries.sql`, `src/dashboard.py` | | |

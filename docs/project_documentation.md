@@ -6,7 +6,7 @@
 6 source CSVs + product mapping
         |  src/profile_data.py   profiling report
         v
-    src/etl.py                   clean, match, upsert (one transaction)
+    m3_load_mysql.py             clean, match, upsert (one transaction)
         v
 MySQL ShopSphere_Ecommerce_DB    tables + views (business rules)
         |-- src/reports.py       unified dataset, BI report, reconciliation
@@ -37,11 +37,11 @@ MySQL ShopSphere_Ecommerce_DB    tables + views (business rules)
 ## Incremental loading
 
 Put each hour's extract in its own folder (same file names, any subset) and run
-`python -m src.etl <folder>`. Unchanged rows are skipped. Payments or deliveries that
+`python m3_load_mysql.py <folder>`. Unchanged rows are skipped. Payments or deliveries that
 arrive before their order are linked on a later load. A cron entry for hourly runs:
 
 ```
-0 * * * * cd /path/to/repo && python -m src.etl /path/to/latest_extract && python -m src.reports && python -m src.dashboard
+0 * * * * cd /path/to/repo && python m3_load_mysql.py /path/to/latest_extract && python -m src.reports && python -m src.dashboard
 ```
 
 ## Limitations

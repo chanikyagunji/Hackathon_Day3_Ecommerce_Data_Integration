@@ -1,4 +1,7 @@
-"""Stages 02-04: clean, integrate and load.
+"""Member 3: create the MySQL database, then full or incremental load.
+
+Usage:  python m3_load_mysql.py [folder] [--reset]
+
 
 A full load is an incremental load into an empty database, so there is one code path:
   1. hash every raw row and skip rows unchanged since the last load (Etl_Row_Hash, per business key)
@@ -246,6 +249,7 @@ def load(folder=RAW):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", nargs="?", default=str(RAW), help="folder holding new source files")
+    parser.add_argument("--reset", action="store_true", help="DROP and rebuild the database first")
     args = parser.parse_args()
-    create_database()
+    create_database(reset=args.reset)
     print(load(args.folder).to_string(index=False))

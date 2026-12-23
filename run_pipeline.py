@@ -1,7 +1,8 @@
 """End to end: (generate) -> profile -> clean and load MySQL -> reports -> dashboard."""
 import argparse
 
-from src import dashboard, etl, generate_data, profile_data, reports
+import m3_load_mysql as etl
+from src import dashboard, generate_data, profile_data, reports
 from src.common import INCREMENTAL, RAW
 
 if __name__ == "__main__":

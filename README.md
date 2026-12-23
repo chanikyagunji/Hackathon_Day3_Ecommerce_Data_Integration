@@ -20,8 +20,14 @@ python run_pipeline.py --reset             # --reset DROPS ShopSphere_Ecommerce_
 Incremental load (run it twice: the second run changes nothing):
 
 ```bash
-python -m src.etl data/incremental/batch_01
+python m3_load_mysql.py data/incremental/batch_01
 python -m src.reports && python -m src.dashboard
+```
+
+Backend API (details in `docs/member3_database_api.md`):
+
+```bash
+python -m web.app
 ```
 
 Tests (use a separate database):
@@ -48,6 +54,7 @@ Connection settings: `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`.
 | Business queries and report | `sql/03_business_queries.sql`, `reports/03_business_report.md` |
 | Reconciliation engine and report | `sql/02_views.sql`, `reports/04_reconciliation_report.md` |
 | Dashboard | `dashboard/ShopSphere_Dashboard.xlsx` |
+| Database loader and backend API (Member 3) | `m3_load_mysql.py`, `web/app.py`, `config/db_config.py`, `docs/member3_database_api.md` |
 | Documentation, demo script, contributions | `docs/` |
 
 ## Results on the synthetic data (before the incremental batch)
